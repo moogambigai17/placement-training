@@ -1,0 +1,16 @@
+
+price1 = float(input())
+price2 = float(input())
+
+total = price1 + price2
+
+if price1 > price2:
+    higher = price1
+    lower = price2
+else:
+    higher = price2
+    lower = price1
+
+print("Total Bill =", total)
+print("Higher Price =", higher)
+print("Lower Price =", lower)
