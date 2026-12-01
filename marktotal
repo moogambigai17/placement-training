@@ -1,0 +1,8 @@
+marks = float(input())
+total = float(input())
+
+if total > 0:
+    percentage = (marks / total) * 100
+    print(f"Percentage = {percentage:.2f}%")
+else:
+    print("Invalid Total Marks")
